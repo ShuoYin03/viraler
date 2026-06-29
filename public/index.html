@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vlog Rough Cut</title>
+    <link rel="stylesheet" href="/public/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar" aria-label="Project overview">
+        <div>
+          <p class="eyebrow">AI rough-cut workbench</p>
+          <h1>Vlog Rough Cut</h1>
+        </div>
+        <div class="status-strip">
+          <span>Index</span>
+          <span>Story</span>
+          <span>EDL</span>
+          <span>Feedback</span>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="panel ingest">
+          <div class="panel-heading">
+            <p class="eyebrow">Source material</p>
+            <h2>Asset Index</h2>
+          </div>
+          <div id="brief" class="brief"></div>
+          <div id="asset-list" class="asset-list"></div>
+        </aside>
+
+        <section class="stage" aria-label="Editable rough cut">
+          <div class="preview">
+            <div class="phone-frame">
+              <div class="safe-zone">
+                <div class="video-signal"></div>
+                <div id="preview-caption" class="preview-caption"></div>
+              </div>
+            </div>
+            <div class="metrics" id="metrics"></div>
+          </div>
+
+          <div class="controls" aria-label="Feedback commands">
+            <button type="button" data-command="shorten">Shorten</button>
+            <button type="button" data-command="lock-highlight">Lock highlight</button>
+            <button type="button" data-command="remove-broll">Remove B-roll</button>
+            <button type="button" data-command="reset">Reset</button>
+          </div>
+
+          <div class="timeline-wrap">
+            <div class="timeline-head">
+              <div>
+                <p class="eyebrow">Editable JSON EDL</p>
+                <h2>Timeline</h2>
+              </div>
+              <button type="button" id="export-json">Export JSON</button>
+            </div>
+            <div id="timeline" class="timeline"></div>
+          </div>
+        </section>
+
+        <aside class="panel plan">
+          <div class="panel-heading">
+            <p class="eyebrow">Story planner</p>
+            <h2>Five Beats</h2>
+          </div>
+          <div id="chapters" class="chapters"></div>
+          <pre id="json-output" class="json-output" aria-label="Timeline JSON"></pre>
+        </aside>
+      </section>
+    </main>
+    <script type="module" src="/public/app.mjs"></script>
+  </body>
+</html>
