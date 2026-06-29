@@ -23,6 +23,27 @@ Open `http://localhost:4173` after starting the server.
 
 Use `npm run rough-cut` when you want to test the core planning quality without the UI. It reads a JSON project brief plus clip metadata, then outputs `AssetIndex`, `StoryPlan`, `TimelineEDL`, and a small quality report.
 
+## Fixtures
+
+Tiny metadata fixtures are committed under `fixtures/projects/`. Use
+`fixtures/projects/minimal-project.json` when tests need a contract-valid project
+without real video files.
+
+Large or private videos belong in the ignored local media folder:
+
+```text
+fixtures/
+  projects/
+    minimal-project.json
+  local-media/
+    sample-a.mp4
+    sample-b.mov
+```
+
+Tests must not require files from `fixtures/local-media/`; that folder is for
+manual experiments and local evaluation only. See `fixtures/README.md` for the
+fixture conventions.
+
 ## Core Interfaces
 
 The core boundary is split by responsibility under `src/core/`. Contract helpers live in

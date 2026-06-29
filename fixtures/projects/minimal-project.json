@@ -1,0 +1,37 @@
+{
+  "brief": {
+    "id": "fixture-minimal-project",
+    "title": "Minimal fixture project",
+    "platform": "reels",
+    "targetDurationSec": 15,
+    "videoType": "fixture_test",
+    "language": "en",
+    "style": "contract validation",
+    "theme": "Synthetic metadata-only fixture",
+    "mustIncludeClipIds": [
+      "fixture-clip-001"
+    ],
+    "excludeClipIds": []
+  },
+  "clips": [
+    {
+      "id": "fixture-clip-001",
+      "fileName": "synthetic/placeholder.mp4",
+      "durationSec": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasAudio": false,
+      "transcript": "",
+      "tags": [
+        "fixture",
+        "synthetic"
+      ],
+      "shotType": "placeholder",
+      "brightness": 0.5,
+      "stability": 0.8,
+      "faces": 0,
+      "motion": 0.2
+    }
+  ],
+  "feedbackCommands": []
+}
